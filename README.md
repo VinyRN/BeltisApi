@@ -128,6 +128,15 @@ Relacionamentos principais:
 * Lot → AuctionBid (1:N)
 * User → AuctionBid (1:N)
 
+### Sugestao de carga inicial
+
+Para facilitar os testes, inserir os status abaixo:
+
+```sql
+INSERT INTO StatusAuction (Name) VALUES ('Draft');
+INSERT INTO StatusAuction (Name) VALUES ('Open');
+INSERT INTO StatusAuction (Name) VALUES ('Closed');
+```
 ---
 
 ## ⚙️ Funcionalidades
